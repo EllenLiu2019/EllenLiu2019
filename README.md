@@ -52,11 +52,11 @@ graph TD
 
 ## 📑 Daily ArXiv Summary
 <!-- DAILY_ARXIV_SUMMARY_START -->
-**Updated on: 2026-11-29**
+**Updated on: 2026-11-30**
 
- 1. [Diverse Alternative Reasoning Traces for Hard Math Problems](http://arxiv.org/abs/2611.34928v1)
- 2. [$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents](http://arxiv.org/abs/2611.34920v1)
- 3. [DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents](http://arxiv.org/abs/2611.34852v1)
+ 1. [When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings](http://arxiv.org/abs/2611.37296v1)
+ 2. [From Prompt to Variable: How Acceptance, Section, and Label Rules Shape LLM-Extracted Financial Disclosures](http://arxiv.org/abs/2611.37293v1)
+ 3. [Disentangling and Mitigating Biases in LLM-as-a-Judge Evaluation of Summaries](http://arxiv.org/abs/2611.37292v1)
 <!-- DAILY_ARXIV_SUMMARY_END -->
 
 ## 🌐 Connect
