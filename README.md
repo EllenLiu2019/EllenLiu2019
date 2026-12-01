@@ -52,11 +52,9 @@ graph TD
 
 ## 📑 Daily ArXiv Summary
 <!-- DAILY_ARXIV_SUMMARY_START -->
-**Updated on: 2026-11-30**
+**Updated on: 2026-12-01**
 
- 1. [When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings](http://arxiv.org/abs/2611.37296v1)
- 2. [From Prompt to Variable: How Acceptance, Section, and Label Rules Shape LLM-Extracted Financial Disclosures](http://arxiv.org/abs/2611.37293v1)
- 3. [Disentangling and Mitigating Biases in LLM-as-a-Judge Evaluation of Summaries](http://arxiv.org/abs/2611.37292v1)
+No new papers found today.
 <!-- DAILY_ARXIV_SUMMARY_END -->
 
 ## 🌐 Connect
