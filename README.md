@@ -52,9 +52,11 @@ graph TD
 
 ## 📑 Daily ArXiv Summary
 <!-- DAILY_ARXIV_SUMMARY_START -->
-**Updated on: 2026-12-02**
+**Updated on: 2026-12-03**
 
-No new papers found today.
+ 1. [Grounded Policy Learning for Computer Use Agents](http://arxiv.org/abs/2612.04357v1)
+ 2. [What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA](http://arxiv.org/abs/2612.04322v1)
+ 3. [Generative Curriculum Learning](http://arxiv.org/abs/2612.04319v1)
 <!-- DAILY_ARXIV_SUMMARY_END -->
 
 ## 🌐 Connect
