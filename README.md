@@ -52,11 +52,11 @@ graph TD
 
 ## 📑 Daily ArXiv Summary
 <!-- DAILY_ARXIV_SUMMARY_START -->
-**Updated on: 2026-12-10**
+**Updated on: 2026-12-11**
 
- 1. [Training LLMs to Guide Research by Studying AI Research Papers](http://arxiv.org/abs/2612.15445v1)
- 2. [When English Says Only "You": Script and Social Register in LLM Generation](http://arxiv.org/abs/2612.15419v1)
- 3. [MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing](http://arxiv.org/abs/2612.15402v1)
+ 1. [ATLAS: Agentic ASR Tuning for Research Labor Scaling](http://arxiv.org/abs/2612.17287v1)
+ 2. [Intervened partial replay for multi-turn agent trajectory repair](http://arxiv.org/abs/2612.17271v1)
+ 3. [Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth](http://arxiv.org/abs/2612.17256v1)
 <!-- DAILY_ARXIV_SUMMARY_END -->
 
 ## 🌐 Connect
