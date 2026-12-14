@@ -52,11 +52,9 @@ graph TD
 
 ## 📑 Daily ArXiv Summary
 <!-- DAILY_ARXIV_SUMMARY_START -->
-**Updated on: 2026-12-13**
+**Updated on: 2026-12-14**
 
- 1. [ATLAS: Agentic ASR Tuning for Research Labor Scaling](http://arxiv.org/abs/2612.17287v1)
- 2. [Intervened partial replay for multi-turn agent trajectory repair](http://arxiv.org/abs/2612.17271v1)
- 3. [Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth](http://arxiv.org/abs/2612.17256v1)
+No new papers found today.
 <!-- DAILY_ARXIV_SUMMARY_END -->
 
 ## 🌐 Connect
