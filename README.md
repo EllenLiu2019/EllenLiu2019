@@ -52,11 +52,11 @@ graph TD
 
 ## 📑 Daily ArXiv Summary
 <!-- DAILY_ARXIV_SUMMARY_START -->
-**Updated on: 2026-12-16**
+**Updated on: 2026-12-17**
 
- 1. [AnchorOpt: Structured Runtime Optimization in Agent Harnesses](http://arxiv.org/abs/2612.25069v1)
- 2. [Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs](http://arxiv.org/abs/2612.25052v1)
- 3. [Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory](http://arxiv.org/abs/2612.25039v1)
+ 1. [STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning](http://arxiv.org/abs/2612.26329v1)
+ 2. [Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data](http://arxiv.org/abs/2612.26234v1)
+ 3. [Refining ARUQULA vs. Rebuilding It from Scratch at Text2SPARQL 2026: When Less Is Not (Yet) More](http://arxiv.org/abs/2612.26198v1)
 <!-- DAILY_ARXIV_SUMMARY_END -->
 
 ## 🌐 Connect
