@@ -52,11 +52,9 @@ graph TD
 
 ## 📑 Daily ArXiv Summary
 <!-- DAILY_ARXIV_SUMMARY_START -->
-**Updated on: 2026-12-18**
+**Updated on: 2026-12-19**
 
- 1. [When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents](http://arxiv.org/abs/2612.28456v1)
- 2. [FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems](http://arxiv.org/abs/2612.28372v1)
- 3. [Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share](http://arxiv.org/abs/2612.28320v1)
+No new papers found today.
 <!-- DAILY_ARXIV_SUMMARY_END -->
 
 ## 🌐 Connect
