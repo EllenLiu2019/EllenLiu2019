@@ -52,9 +52,11 @@ graph TD
 
 ## 📑 Daily ArXiv Summary
 <!-- DAILY_ARXIV_SUMMARY_START -->
-**Updated on: 2026-12-21**
+**Updated on: 2026-12-22**
 
-No new papers found today.
+ 1. [How Much Is Inferred? Measuring Lexically-Grounded Inferential Distance in Datasets and Models](http://arxiv.org/abs/2612.33079v1)
+ 2. [GenEAES: A Framework for Generative Explainable Essay Scoring using Reinforcement Learning](http://arxiv.org/abs/2612.33064v1)
+ 3. [AgentForgetBench: A Benchmark for Deletion Granularity in Agent Memory](http://arxiv.org/abs/2612.33038v1)
 <!-- DAILY_ARXIV_SUMMARY_END -->
 
 ## 🌐 Connect
