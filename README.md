@@ -52,9 +52,11 @@ graph TD
 
 ## 📑 Daily ArXiv Summary
 <!-- DAILY_ARXIV_SUMMARY_START -->
-**Updated on: 2026-12-23**
+**Updated on: 2026-12-24**
 
-No new papers found today.
+ 1. [E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation](http://arxiv.org/abs/2612.39410v1)
+ 2. [Toward autonomous curation of large-scale thermoelectric plot data](http://arxiv.org/abs/2612.39387v1)
+ 3. [BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail](http://arxiv.org/abs/2612.39352v1)
 <!-- DAILY_ARXIV_SUMMARY_END -->
 
 ## 🌐 Connect
