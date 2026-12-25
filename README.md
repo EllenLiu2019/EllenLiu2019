@@ -52,11 +52,11 @@ graph TD
 
 ## 📑 Daily ArXiv Summary
 <!-- DAILY_ARXIV_SUMMARY_START -->
-**Updated on: 2026-12-24**
+**Updated on: 2026-12-25**
 
- 1. [E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation](http://arxiv.org/abs/2612.39410v1)
- 2. [Toward autonomous curation of large-scale thermoelectric plot data](http://arxiv.org/abs/2612.39387v1)
- 3. [BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail](http://arxiv.org/abs/2612.39352v1)
+ 1. [Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs](http://arxiv.org/abs/2612.40806v1)
+ 2. [Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked](http://arxiv.org/abs/2612.40708v1)
+ 3. [BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests](http://arxiv.org/abs/2612.40707v1)
 <!-- DAILY_ARXIV_SUMMARY_END -->
 
 ## 🌐 Connect
