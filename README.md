@@ -52,11 +52,11 @@ graph TD
 
 ## 📑 Daily ArXiv Summary
 <!-- DAILY_ARXIV_SUMMARY_START -->
-**Updated on: 2026-12-25**
+**Updated on: 2026-12-26**
 
- 1. [Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs](http://arxiv.org/abs/2612.40806v1)
- 2. [Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked](http://arxiv.org/abs/2612.40708v1)
- 3. [BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests](http://arxiv.org/abs/2612.40707v1)
+ 1. [RSIBench: Can AI Agents Improve Their Own Harnesses?](http://arxiv.org/abs/2612.41450v1)
+ 2. [Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](http://arxiv.org/abs/2612.41432v1)
+ 3. [Auditing LLM-as-a-Judge Biases in Decision Models](http://arxiv.org/abs/2612.41429v1)
 <!-- DAILY_ARXIV_SUMMARY_END -->
 
 ## 🌐 Connect
