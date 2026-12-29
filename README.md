@@ -52,11 +52,11 @@ graph TD
 
 ## 📑 Daily ArXiv Summary
 <!-- DAILY_ARXIV_SUMMARY_START -->
-**Updated on: 2026-12-28**
+**Updated on: 2026-12-29**
 
- 1. [RSIBench: Can AI Agents Improve Their Own Harnesses?](http://arxiv.org/abs/2612.41450v1)
- 2. [Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](http://arxiv.org/abs/2612.41432v1)
- 3. [Auditing LLM-as-a-Judge Biases in Decision Models](http://arxiv.org/abs/2612.41429v1)
+ 1. [Feasibility Before Optimality: Feasibility-Aligned Policy Optimization for End-to-End LLM-Based Combinatorial Optimization](http://arxiv.org/abs/2612.43545v1)
+ 2. [Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations](http://arxiv.org/abs/2612.43503v1)
+ 3. [Transition Affinity: A Unified Notion of Geometry for LLMs and Text Corpora](http://arxiv.org/abs/2612.43441v1)
 <!-- DAILY_ARXIV_SUMMARY_END -->
 
 ## 🌐 Connect
