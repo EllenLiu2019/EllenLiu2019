@@ -52,11 +52,11 @@ graph TD
 
 ## 📑 Daily ArXiv Summary
 <!-- DAILY_ARXIV_SUMMARY_START -->
-**Updated on: 2026-12-29**
+**Updated on: 2026-12-30**
 
- 1. [Feasibility Before Optimality: Feasibility-Aligned Policy Optimization for End-to-End LLM-Based Combinatorial Optimization](http://arxiv.org/abs/2612.43545v1)
- 2. [Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations](http://arxiv.org/abs/2612.43503v1)
- 3. [Transition Affinity: A Unified Notion of Geometry for LLMs and Text Corpora](http://arxiv.org/abs/2612.43441v1)
+ 1. [Rethinking Evaluation Awareness in LLMs: What are we Measuring?](http://arxiv.org/abs/2612.47083v1)
+ 2. [Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation](http://arxiv.org/abs/2612.47078v1)
+ 3. [Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding](http://arxiv.org/abs/2612.47059v1)
 <!-- DAILY_ARXIV_SUMMARY_END -->
 
 ## 🌐 Connect
