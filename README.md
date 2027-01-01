@@ -52,11 +52,9 @@ graph TD
 
 ## 📑 Daily ArXiv Summary
 <!-- DAILY_ARXIV_SUMMARY_START -->
-**Updated on: 2026-12-31**
+**Updated on: 2027-01-01**
 
- 1. [Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts](http://arxiv.org/abs/2612.48925v1)
- 2. [SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala](http://arxiv.org/abs/2612.48917v1)
- 3. [EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses](http://arxiv.org/abs/2612.48915v1)
+No new papers found today.
 <!-- DAILY_ARXIV_SUMMARY_END -->
 
 ## 🌐 Connect
